@@ -1,6 +1,6 @@
 # Artificial Intelligence: (Personal Digital Assistant)
 
-<h3>🌟 Introducing Solace: AI Personal Assistant 🌟</h3>
+<h3> Introducing Solace: AI Personal Assistant</h3>
 
 <p>Welcome to the future, where your wildest dreams of a personal assistant come to life with Solace - an unparalleled AI companion designed to elevate your productivity, inspiration, and imagination to new heights!
 
